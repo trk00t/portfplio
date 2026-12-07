@@ -248,8 +248,8 @@ export const contactMethods = [
   {
     id: 'whatsapp',
     label: 'WhatsApp',
-    value: '+213 558 481 443',
-    href: 'https://wa.me/213558481443',
+    value: '+213 780 323 128',
+    href: 'https://wa.me/213780323128',
     icon: 'whatsapp',
     actionLabel: 'Message on WhatsApp',
   },
