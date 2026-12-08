@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Tarek Gousmi',
-  role: 'Full-Stack Web Developer (Laravel & React & Flutter )',
+  role: 'Full-Stack Web Developer (Laravel & React & Flutter)',
   location: 'Algiers, Algeria',
   github: 'https://github.com/trk00t',
   email: 'trk010tgtek@gmail.com',
